@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  body {
+    @apply bg-[#F8F9FA] text-[#1A1A1A] font-sans antialiased overflow-x-hidden selection:bg-[#454545] selection:text-white;
+  }
+}
+
+/* Translucent Glassmorphism Utilities to complement the 3D grid */
+.glass-nav {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(69, 69, 69, 0.15);
+  border-radius: 6px !important;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(69, 69, 69, 0.15);
+  border-radius: 6px !important;
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+}
+
+.glass-card:hover {
+  border-color: rgba(69, 69, 69, 0.4);
+  box-shadow: 0 8px 30px -4px rgba(69, 69, 69, 0.12);
+}
+
+/* Custom Scrollbar - Light Theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(240, 241, 243, 0.8);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #454545;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #222222;
+}
+
+/* Force 6px max border radius globally */
+button, input, textarea, select, .rounded-xl, .rounded-2xl, .rounded-3xl, .rounded-full {
+  border-radius: 6px !important;
+}
