@@ -17,7 +17,7 @@ export function Hero() {
   const [displayedText, setDisplayedText] = useState('');
   const [isDeleting, setIsDeleting] = useState(false);
 
-  const resumeUrl = "https://drive.google.com/file/d/1hlLg2AcwnXa715e0qFNx7h_ssThn4bzN/view?usp=drive_link";
+  const resumeUrl = "https://drive.google.com/file/d/1tEZWEaUABAYdtVH38KQ2rPU_MljVn7nU/view?usp=sharing";
 
   useEffect(() => {
     let timeoutId;

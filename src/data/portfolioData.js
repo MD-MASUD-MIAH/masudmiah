@@ -10,7 +10,7 @@ export const portfolioData = {
       "Web Developer"
     ],
     tagline: "I am Masud, a developer passionate about transforming curiosity into creation. I started coding by building real projects and have grown by constantly embracing new technologies.",
-    location: "Bangladesh / Remote",
+    location: "Dhaka / Bangladesh ",
     timezone: "Asia/Dhaka",
     timezoneLabel: "BST (UTC+6)",
     status: "Available for Full-time Roles & Contracts",

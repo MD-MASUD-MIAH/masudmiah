@@ -16,7 +16,7 @@ export function Navbar() {
     { name: 'CONTACT', href: '#contact' },
   ];
 
-  const resumeUrl = "https://drive.google.com/file/d/1hlLg2AcwnXa715e0qFNx7h_ssThn4bzN/view?usp=drive_link";
+  const resumeUrl = "https://drive.google.com/file/d/1tEZWEaUABAYdtVH38KQ2rPU_MljVn7nU/view?usp=sharing";
 
   return (
     <header className="fixed top-0 left-0 right-0 z-40 px-0 py-4">
